@@ -254,36 +254,6 @@
    ]
   },
   {
-   "id": "pd-neut-cwl_cosio-d20_scan-linked-cosio",
-   "kind": "structure",
-   "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Cooling scan · the 213 patterns linked from the data collection, fitted from 2.3 K up with the magnetic structure",
-   "formula": "Co O Si",
-   "elements": [
-    "Co",
-    "O",
-    "Si"
-   ],
-   "space_group": "P n m a",
-   "cell": [
-    10.3081,
-    6.00219,
-    4.78739,
-    90.0,
-    90.0,
-    90.0
-   ],
-   "source": "EasyDiffraction",
-   "files": [
-    {
-     "path": "structures/pd-neut-cwl_cosio-d20_scan-linked-cosio.edi",
-     "format": "edi",
-     "sha256": "88c780740b0131b572e71b7b38679f7a8045b4f2bc7c6e4cf01e31441f36a8c0",
-     "bytes": 1809
-    }
-   ]
-  },
-  {
    "id": "pd-neut-cwl_ho2banio5-d1b-Ho2BaNiO5",
    "kind": "structure",
    "name": "Ho₂BaNiO₅ [P_a2_1/c]",
@@ -1599,34 +1569,6 @@
      "format": "edi",
      "sha256": "cc01d72f4ebee6eda3bb9ccdf898419c8bbc5391b436de84fbf82bff3b70213d",
      "bytes": 35214
-    }
-   ]
-  },
-  {
-   "id": "pd-neut-cwl_cosio-d20_scan-linked-d20",
-   "kind": "experiment",
-   "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Cooling scan · the 213 patterns linked from the data collection, fitted from 2.3 K up with the magnetic structure",
-   "formula": "Co O Si",
-   "elements": [
-    "Co",
-    "O",
-    "Si"
-   ],
-   "radiation": "neutron",
-   "technique": "powder constant wavelength",
-   "instrument": "D20",
-   "facility": "ILL",
-   "source": "EasyDiffraction",
-   "structures": [
-    "pd-neut-cwl_cosio-d20_scan-linked-cosio"
-   ],
-   "files": [
-    {
-     "path": "experiments/pd-neut-cwl_cosio-d20_scan-linked-d20.edi",
-     "format": "edi",
-     "sha256": "b95d187be394dd845a51e0af8ec0cf4257993e61e458a35b54b64a7faf916fc6",
-     "bytes": 1446
     }
    ]
   },
@@ -6245,118 +6187,6 @@
      "app": "pd-neut-cwl_cosio-d20_scan-213f",
      "app_docs": "website/surfaces/docs/application/tutorials/cases/pd-neut-cwl_cosio-d20_scan-213f.md",
      "cli_docs": "docs/user/cli/pd-neut-cwl_cosio-d20_scan-213f/index.md"
-    }
-   }
-  },
-  {
-   "id": "pd-neut-cwl_cosio-d20_scan-linked",
-   "kind": "project",
-   "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Cooling scan · the 213 patterns linked from the data collection, fitted from 2.3 K up with the magnetic structure",
-   "formula": "Co O Si",
-   "elements": [
-    "Co",
-    "O",
-    "Si"
-   ],
-   "radiation": "neutron",
-   "technique": "powder constant wavelength",
-   "instrument": "D20",
-   "facility": "ILL",
-   "source": "EasyDiffraction",
-   "files": [
-    {
-     "path": "projects/pd-neut-cwl_cosio-d20_scan-linked.zip",
-     "format": "zip",
-     "sha256": "b3318a3599ad78ffae25bbf9f7ce035925070c38c9fb55dcd10dca3434ef9b4f",
-     "bytes": 2785
-    }
-   ],
-   "case": {
-    "schema": "edi-case/1",
-    "id": "pd-neut-cwl_cosio-d20_scan-linked",
-    "order": 25,
-    "provenance": "# pd-neut-cwl_cosio-d20_scan-linked: provenance\n\n## Sources\n\n- **Data:** the 213 D20 (ILL) patterns of [`pd-neut-cwl_cosio-d20_scan-213f`](../pd-neut-cwl_cosio-d20_scan-213f/PROVENANCE.md),\n  not held in the project. The experiment links the data collection entry `pd-neut-cwl_cosio-d20_scan-213f-scan-files`,\n  which publishes the same 213 files one by one in name order, each byte-identical to the member of the same name in\n  `pd-neut-cwl_cosio-d20_scan-213f-scan.zip`. The link records the entry, the number of files (213), their total size\n  (12 926 118 bytes) and the digest of their file list,\n  `84254be2c56d9f72b03ae9c531f9939616d963577cb2a2724a6d1a6c0b520b06`: the SHA-256 of one `<name>\\t<sha256>\\n` line per\n  file, names in bytewise order ([ADR-0130](../../../dev/adrs/0130-copy-or-link-online-data.md)).\n- **Model:** the 213f project's structure, experiment and analysis unchanged, except that the experiment holds no\n  measured data (the template's data come from its file in the scan) and the analysis names the template file,\n  `01_213_002p3440.dat`, the 2.3 K pattern whose data the 213f experiment holds.\n\n## Expected values\n\n`n_free` is the 213f case's 44. The reduced χ² and the iteration count of the last file are regression pins from the\nfirst fit of this case: the edi command line at the commit `expected.json` names, built against crysta 30be5d973. The\nsame build fitted the 213f project, which holds the files in its folder, and gave a machine record identical in every\nfield but the elapsed time (reduced χ² 4.350599817, Rwp 0.04386584942). That equality is the check that a linked scan\nfits exactly as a copied one.\n",
-    "title": "Co₂SiO₄ on D20, cooling scan linked from the data collection",
-    "nav_title": "Co₂SiO₄ linked pd-neut-cwl",
-    "diffraction_lib": {
-     "tutorial": "refine-cosio-d20-tscan",
-     "match": "follows"
-    },
-    "tags": [
-     {
-      "facet": "purpose",
-      "value": "refinement",
-      "label": "Fitting"
-     },
-     {
-      "facet": "fittingMode",
-      "value": "sequential",
-      "label": "Sequential"
-     },
-     {
-      "facet": "sampleForm",
-      "value": "powder",
-      "label": "pd"
-     },
-     {
-      "facet": "probe",
-      "value": "neutron",
-      "label": "neut"
-     },
-     {
-      "facet": "beamMode",
-      "value": "constant wavelength",
-      "label": "cwl"
-     },
-     {
-      "facet": "scatteringType",
-      "value": "bragg",
-      "label": "Bragg"
-     },
-     {
-      "facet": "structure",
-      "value": "crystal",
-      "label": "Crystal structure"
-     },
-     {
-      "facet": "structure",
-      "value": "magnetic",
-      "label": "Magnetic structure"
-     }
-    ],
-    "structures": [
-     "pd-neut-cwl_cosio-d20_scan-linked-cosio"
-    ],
-    "experiments": [
-     "pd-neut-cwl_cosio-d20_scan-linked-d20"
-    ],
-    "data": [],
-    "structure_from": "collection",
-    "data_from": [
-     "collection"
-    ],
-    "section": "Multiple datasets",
-    "section_icon": "layer-group",
-    "pin": {
-     "commit": "c9c5c34246bc1cc08c8a45af24f307a157f4c89a",
-     "reason": "First fit of the linked case, measured with the edi command line (fit --dry --report machine) linked against crysta 30be5d973, its scan files read from the data cache; the machine record equals the copied 213f project's fitted on the same build. See PROVENANCE.md.",
-     "kind": "measured",
-     "values": {
-      "reduced_chi_square": 4.350599817,
-      "iterations": 1.0
-     }
-    },
-    "interfaces": [
-     "app",
-     "python",
-     "cli"
-    ],
-    "tutorials": {
-     "python": "docs/user/tutorials/pd-neut-cwl_cosio-d20_scan-linked.ipynb",
-     "app": "pd-neut-cwl_cosio-d20_scan-linked",
-     "app_docs": "website/surfaces/docs/application/tutorials/cases/pd-neut-cwl_cosio-d20_scan-linked.md",
-     "cli_docs": "docs/user/cli/pd-neut-cwl_cosio-d20_scan-linked/index.md"
     }
    }
   },
