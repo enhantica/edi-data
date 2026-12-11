@@ -8,7 +8,7 @@
   "Y"
  ],
  "formula": "Cu Ga Mn O Y",
- "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+ "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
  "description": "160 GSAS files as measured · 32 temperatures × 5 bank pairs",
  "radiation": "neutron",
  "technique": "powder time-of-flight",

@@ -1,7 +1,6 @@
 {
  "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish",
  "structures": [
-  "pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12",
   "pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12_137_513"
  ],
  "elements": [
@@ -12,7 +11,7 @@
   "Y"
  ],
  "formula": "Cu Ga Mn O Y",
- "name": "Y₂CuGaMn₄O₁₂ [P4₂/nmc]",
+ "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
  "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
  "radiation": "neutron",
  "technique": "powder time-of-flight",
