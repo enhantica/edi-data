@@ -253,8 +253,8 @@
     {
      "path": "structures/pd-neut-cwl_cosio-d20_2k-cosio.edi",
      "format": "edi",
-     "sha256": "0d7563856cba2b08b6426b8ae52b85151a9d7924878bb4a18eb5037491a1ab53",
-     "bytes": 1815
+     "sha256": "415f8328d29094b703173bf5b9528a6293bad89f368bc66e24316cede23810e6",
+     "bytes": 1739
     }
    ]
   },
@@ -283,8 +283,8 @@
     {
      "path": "structures/pd-neut-cwl_cosio-d20_scan-213f-cosio.edi",
      "format": "edi",
-     "sha256": "88c780740b0131b572e71b7b38679f7a8045b4f2bc7c6e4cf01e31441f36a8c0",
-     "bytes": 1809
+     "sha256": "42fed9115d89059543247f843c195ac786bb7149e0808f56ac42013f48cc1df0",
+     "bytes": 1733
     }
    ]
   },
@@ -313,8 +313,8 @@
     {
      "path": "structures/pd-neut-cwl_cosio-d20_scan-linked-cosio.edi",
      "format": "edi",
-     "sha256": "88c780740b0131b572e71b7b38679f7a8045b4f2bc7c6e4cf01e31441f36a8c0",
-     "bytes": 1809
+     "sha256": "42fed9115d89059543247f843c195ac786bb7149e0808f56ac42013f48cc1df0",
+     "bytes": 1733
     }
    ]
   },
@@ -1026,8 +1026,8 @@
     {
      "path": "structures/pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12_137_513.edi",
      "format": "edi",
-     "sha256": "8c23c37e5b281bb19453e283637bde8f1995517eb8cf14b1ef1aa998af55cd8c",
-     "bytes": 3470
+     "sha256": "81eebc04102fe2d901201eae727e656dd086f8598e1c74d98a22f7952f04bc81",
+     "bytes": 3394
     }
    ]
   },
@@ -1379,8 +1379,8 @@
     {
      "path": "structures/sc-neut-cwl_cosio-heidi-cosio_2k5.edi",
      "format": "edi",
-     "sha256": "7cae1741aa3bf8787a169976da01721202ecbba7aadfc13bf76daa933b743ef2",
-     "bytes": 2372
+     "sha256": "709eb619bdba0871b5c4388ba3d9b14f5a2eccd82991c99526c5c5c5750ce60c",
+     "bytes": 2296
     }
    ]
   },
@@ -7346,8 +7346,8 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20_2k.zip",
      "format": "zip",
-     "sha256": "fb5b7e05211350d50fe81274bebaad630691cb085dc9f5f0c8fa5c9c549bb02b",
-     "bytes": 16254
+     "sha256": "bf3bcb8c82268a4b1200ea41e647fccec7345313679b17fc449e37ec113e5bac",
+     "bytes": 16205
     }
    ],
    "case": {
@@ -7473,8 +7473,8 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20_scan-213f.zip",
      "format": "zip",
-     "sha256": "2fd936ace0bd9f9509840afd9cc0aa6e8825bc7612e2dd1dc4a5f94b534f426b",
-     "bytes": 3359332
+     "sha256": "d828ebeee18ecb8313e96fd0a593fa3e18db82fe7d422dbf8bb275697450d381",
+     "bytes": 3359281
     }
    ],
    "case": {
@@ -7598,8 +7598,8 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20_scan-linked.zip",
      "format": "zip",
-     "sha256": "b3318a3599ad78ffae25bbf9f7ce035925070c38c9fb55dcd10dca3434ef9b4f",
-     "bytes": 2785
+     "sha256": "459b662b6c0133c46a001df1169d726e5a1e69a3f1a9ff52dce90bd897cd5d7a",
+     "bytes": 2734
     }
    ]
   },
@@ -9643,8 +9643,8 @@
     {
      "path": "projects/pd-neut-tof_y2cugamn4o12-wish_scan-32p.zip",
      "format": "zip",
-     "sha256": "9f2df6f90768dfc4e9a88ffc4e22554d3ec6e56be30c96ba414ed80b0ccd3b3b",
-     "bytes": 275050
+     "sha256": "bb448164ff760a02e58a20e7e9d0b07391ca2fad19cc40c1870347766d2c1903",
+     "bytes": 275001
     }
    ]
   },
@@ -10431,8 +10431,8 @@
     {
      "path": "projects/sc-neut-cwl_cosio-heidi.zip",
      "format": "zip",
-     "sha256": "b1ddf1e64ca7fc23c070ebec0cb040732429976e13eed9fb44575e54e57b5715",
-     "bytes": 52399
+     "sha256": "1d8927e436254d93c1294397b309f166a91cc086b4a31e83065aa6a8bda51586",
+     "bytes": 52352
     }
    ],
    "case": {
