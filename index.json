@@ -202,7 +202,7 @@
    "id": "pd-neut-cwl_cosio-d20-cosio",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma]",
-   "description": "Olivine · Neutron powder data · Atom positions and site filling",
+   "description": "Olivine · Two cobalt sites",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -232,7 +232,7 @@
    "id": "pd-neut-cwl_cosio-d20_2k-cosio",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine at 2.3 K · Neutron powder data · Magnetic structure fit",
+   "description": "Olivine at 2.3 K · Magnetic order",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -262,7 +262,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f-cosio",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -322,7 +322,7 @@
    "id": "pd-neut-cwl_ho2banio5-d1b-Ho2BaNiO5_14_80",
    "kind": "structure",
    "name": "Ho₂BaNiO₅ [P_a2_1/c]",
-   "description": "Neutron powder diffraction · two arms of one propagation-vector star",
+   "description": "Holmium barium nickelate · Two arms of one propagation-vector star",
    "formula": "Ba Ho Ni O",
    "elements": [
     "Ba",
@@ -352,7 +352,7 @@
    "id": "pd-neut-cwl_hs-hrpt-hs",
    "kind": "structure",
    "name": "ZnCu₃(OD)₆Cl₂ [R-3m]",
-   "description": "Herbertsmithite · Neutron powder data · Peak asymmetry fit",
+   "description": "Herbertsmithite · Asymmetric peaks at low angles",
    "formula": "Cl Cu O Zn",
    "elements": [
     "Cl",
@@ -383,7 +383,7 @@
    "id": "pd-neut-cwl_lamn-3t2-LaMnO3",
    "kind": "structure",
    "name": "LaMnO₃ [Pbnm]",
-   "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+   "description": "Perovskite manganite · Crystallite size and anisotropic strain",
    "formula": "La Mn O",
    "elements": [
     "La",
@@ -413,7 +413,7 @@
    "id": "pd-neut-cwl_lbco-hrpt-lbco",
    "kind": "structure",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "La and Ba share 1 site · Neutron powder data · Peak shape fit",
+   "description": "Cobaltite perovskite · La and Ba share one site",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -475,7 +475,7 @@
    "id": "pd-neut-cwl_lbco_simulation-lbco",
    "kind": "structure",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "Cubic perovskite · No measured data · Simulated neutron pattern",
+   "description": "Cubic perovskite · Calculated pattern, no measured data",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -506,7 +506,7 @@
    "id": "pd-neut-cwl_lmo-echidna-lmo",
    "kind": "structure",
    "name": "LiNiO₂ [R-3m]",
-   "description": "Layered lithium nickel oxide · Neutron data · Li/Ni site mixing fit",
+   "description": "Layered lithium nickel oxide · Li and Ni partly swap sites",
    "formula": "Li Ni O",
    "elements": [
     "Li",
@@ -536,7 +536,7 @@
    "id": "pd-neut-cwl_nio-d20_synthetic-nio",
    "kind": "structure",
    "name": "NiO [C_c2/c]",
-   "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
+   "description": "Nickel oxide · Antiferromagnetic order",
    "formula": "Ni O",
    "elements": [
     "Ni",
@@ -564,7 +564,7 @@
    "id": "pd-neut-cwl_y2o3-spodi-y2o3",
    "kind": "structure",
    "name": "Y₂O₃ [Ia-3]",
-   "description": "Yttrium oxide · Neutron powder data · Directional atom motion fit",
+   "description": "Yttrium oxide · Anisotropic atom displacements",
    "formula": "O Y",
    "elements": [
     "O",
@@ -593,7 +593,7 @@
    "id": "pd-neut-cwl_yalo3-al2o3-spodi-Al2O3",
    "kind": "structure",
    "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
-   "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+   "description": "Two oxides at 3 K · One shared peak shape",
    "formula": "Al O",
    "elements": [
     "Al",
@@ -622,7 +622,7 @@
    "id": "pd-neut-cwl_yalo3-al2o3-spodi-YAlO3",
    "kind": "structure",
    "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
-   "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+   "description": "Two oxides at 3 K · One shared peak shape",
    "formula": "Al O Y",
    "elements": [
     "Al",
@@ -652,7 +652,7 @@
    "id": "pd-neut-tof_cecoal-polaris-cecoal",
    "kind": "structure",
    "name": "CeCoAl₃ [Pmma]",
-   "description": "CeCoAl₃ · Neutron time-of-flight data · Structure and background fit",
+   "description": "Cerium intermetallic · Background as a polynomial",
    "formula": "Al Ce Co",
    "elements": [
     "Al",
@@ -682,7 +682,7 @@
    "id": "pd-neut-tof_ceo2-pearl-ceo2",
    "kind": "structure",
    "name": "CeO₂ [Fm-3m]",
-   "description": "Ceria standard · Neutron time-of-flight data · Instrument calibration",
+   "description": "Ceria standard · Calibrates the instrument",
    "formula": "Ce O",
    "elements": [
     "Ce",
@@ -711,7 +711,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer-austenite",
    "kind": "structure",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -739,7 +739,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer-ferrite",
    "kind": "structure",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -767,7 +767,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-Ho2BaCuO5",
    "kind": "structure",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -797,7 +797,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-Ho2O3",
    "kind": "structure",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ho O",
    "elements": [
     "Ho",
@@ -806,8 +806,8 @@
    "space_group": "I a -3",
    "cell": [
     10.545,
-    10.5767,
-    10.5767,
+    10.545,
+    10.545,
     90.0,
     90.0,
     90.0
@@ -817,8 +817,8 @@
     {
      "path": "structures/pd-neut-tof_ho2bacuo5-wish-Ho2O3.edi",
      "format": "edi",
-     "sha256": "76ff38331435eb3ae49e9183829969bb306e1d53396578ac37275d7a30e5fca1",
-     "bytes": 597
+     "sha256": "f85f24d4a5547057b608a7eaafe18ff06bcf660620bada506caebe00b287f7c5",
+     "bytes": 595
     }
    ]
   },
@@ -826,7 +826,7 @@
    "id": "pd-neut-tof_lbco-si-mcstas-lbco",
    "kind": "structure",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
-   "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
+   "description": "Perovskite with silicon · Two phases in one pattern",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -857,7 +857,7 @@
    "id": "pd-neut-tof_lbco-si-mcstas-si",
    "kind": "structure",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
-   "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
+   "description": "Perovskite with silicon · Two phases in one pattern",
    "formula": "Si",
    "elements": [
     "Si"
@@ -916,7 +916,7 @@
    "id": "pd-neut-tof_ncaf-wish-ncaf",
    "kind": "structure",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -947,7 +947,7 @@
    "id": "pd-neut-tof_si-sepd-si",
    "kind": "structure",
    "name": "Silicon [Fd-3m]",
-   "description": "Silicon standard · Neutron time-of-flight data · Peak shape fit",
+   "description": "Silicon standard · Time-of-flight peak shape",
    "formula": "Si",
    "elements": [
     "Si"
@@ -1003,7 +1003,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-y2cugamn4o12_137_513",
    "kind": "structure",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -1035,7 +1035,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-pbso4",
    "kind": "structure",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -1152,7 +1152,7 @@
    "id": "pd-xray-cwl_lam7o3-p021-lam7o3",
    "kind": "structure",
    "name": "La(Ti,Cr,Mn,Fe,Co,Ni,Cu)O₃ [Pnma]",
-   "description": "7 metals share 1 site · Synchrotron X-rays · Fit of atom positions",
+   "description": "High-entropy perovskite · 7 metals share one site",
    "formula": "Co Cr Cu Fe La Mn Ni O Ti",
    "elements": [
     "Co",
@@ -1188,7 +1188,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-alpo4_c2221",
    "kind": "structure",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al O P",
    "elements": [
     "Al",
@@ -1218,7 +1218,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-alpo4_p63mc",
    "kind": "structure",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al O P",
    "elements": [
     "Al",
@@ -1248,7 +1248,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-latp",
    "kind": "structure",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -1358,7 +1358,7 @@
    "id": "sc-neut-cwl_cosio-heidi-cosio_2k5",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1388,7 +1388,7 @@
    "id": "sc-neut-cwl_cosio-heidi-cosio_300k",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1418,7 +1418,7 @@
    "id": "sc-neut-cwl_cosio-heidi-cosio_55k",
    "kind": "structure",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1448,7 +1448,7 @@
    "id": "sc-neut-cwl_pr2nio4-5c2-pr2nio4",
    "kind": "structure",
    "name": "Pr₂NiO₄ [Fmmm]",
-   "description": "Layered nickelate crystal · Neutron data · Atom position fit",
+   "description": "Layered nickelate · Extra oxygen between the layers",
    "formula": "Ni O Pr",
    "elements": [
     "Ni",
@@ -1478,7 +1478,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi-tb2ti2o7",
    "kind": "structure",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · Neutron data · Atom motion and extinction",
+   "description": "Terbium titanate · Extinction in the crystal",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -1508,7 +1508,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi_simulation-tb2ti2o7",
    "kind": "structure",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · No measured data · Simulated reflections",
+   "description": "Terbium titanate · Calculated reflections, no measured data",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -1538,7 +1538,7 @@
    "id": "sc-neut-tof_taurine-senju-taurine",
    "kind": "structure",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -1629,7 +1629,7 @@
    "id": "pd-neut-cwl_cosio-d20-d20",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma]",
-   "description": "Olivine · Neutron powder data · Atom positions and site filling",
+   "description": "Olivine · Two cobalt sites",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1657,7 +1657,7 @@
    "id": "pd-neut-cwl_cosio-d20_2k-d20",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine at 2.3 K · Neutron powder data · Magnetic structure fit",
+   "description": "Olivine at 2.3 K · Magnetic order",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1685,7 +1685,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f-d20",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -1741,7 +1741,7 @@
    "id": "pd-neut-cwl_ho2banio5-d1b-pattern",
    "kind": "experiment",
    "name": "Ho₂BaNiO₅ [P_a2_1/c]",
-   "description": "Neutron powder diffraction · two arms of one propagation-vector star",
+   "description": "Holmium barium nickelate · Two arms of one propagation-vector star",
    "formula": "Ba Ho Ni O",
    "elements": [
     "Ba",
@@ -1770,7 +1770,7 @@
    "id": "pd-neut-cwl_hs-hrpt-hrpt",
    "kind": "experiment",
    "name": "ZnCu₃(OD)₆Cl₂ [R-3m]",
-   "description": "Herbertsmithite · Neutron powder data · Peak asymmetry fit",
+   "description": "Herbertsmithite · Asymmetric peaks at low angles",
    "formula": "Cl Cu O Zn",
    "elements": [
     "Cl",
@@ -1799,7 +1799,7 @@
    "id": "pd-neut-cwl_lamn-3t2-pattern",
    "kind": "experiment",
    "name": "LaMnO₃ [Pbnm]",
-   "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+   "description": "Perovskite manganite · Crystallite size and anisotropic strain",
    "formula": "La Mn O",
    "elements": [
     "La",
@@ -1825,7 +1825,7 @@
    "id": "pd-neut-cwl_lbco-hrpt-hrpt",
    "kind": "experiment",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "La and Ba share 1 site · Neutron powder data · Peak shape fit",
+   "description": "Cobaltite perovskite · La and Ba share one site",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -1883,7 +1883,7 @@
    "id": "pd-neut-cwl_lbco_simulation-hrpt",
    "kind": "experiment",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "Cubic perovskite · No measured data · Simulated neutron pattern",
+   "description": "Cubic perovskite · Calculated pattern, no measured data",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -1912,7 +1912,7 @@
    "id": "pd-neut-cwl_lmo-echidna-echidna",
    "kind": "experiment",
    "name": "LiNiO₂ [R-3m]",
-   "description": "Layered lithium nickel oxide · Neutron data · Li/Ni site mixing fit",
+   "description": "Layered lithium nickel oxide · Li and Ni partly swap sites",
    "formula": "Li Ni O",
    "elements": [
     "Li",
@@ -1940,7 +1940,7 @@
    "id": "pd-neut-cwl_nio-d20_synthetic-d20",
    "kind": "experiment",
    "name": "NiO [C_c2/c]",
-   "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
+   "description": "Nickel oxide · Antiferromagnetic order",
    "formula": "Ni O",
    "elements": [
     "Ni",
@@ -1967,7 +1967,7 @@
    "id": "pd-neut-cwl_y2o3-spodi-spodi",
    "kind": "experiment",
    "name": "Y₂O₃ [Ia-3]",
-   "description": "Yttrium oxide · Neutron powder data · Directional atom motion fit",
+   "description": "Yttrium oxide · Anisotropic atom displacements",
    "formula": "O Y",
    "elements": [
     "O",
@@ -1994,7 +1994,7 @@
    "id": "pd-neut-cwl_yalo3-al2o3-spodi-spodi",
    "kind": "experiment",
    "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
-   "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+   "description": "Two oxides at 3 K · One shared peak shape",
    "formula": "Al O Y",
    "elements": [
     "Al",
@@ -2023,7 +2023,7 @@
    "id": "pd-neut-tof_cecoal-polaris-polaris",
    "kind": "experiment",
    "name": "CeCoAl₃ [Pmma]",
-   "description": "CeCoAl₃ · Neutron time-of-flight data · Structure and background fit",
+   "description": "Cerium intermetallic · Background as a polynomial",
    "formula": "Al Ce Co",
    "elements": [
     "Al",
@@ -2051,7 +2051,7 @@
    "id": "pd-neut-tof_ceo2-pearl-pearl",
    "kind": "experiment",
    "name": "CeO₂ [Fm-3m]",
-   "description": "Ceria standard · Neutron time-of-flight data · Instrument calibration",
+   "description": "Ceria standard · Calibrates the instrument",
    "formula": "Ce O",
    "elements": [
     "Ce",
@@ -2078,7 +2078,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer-beer",
    "kind": "experiment",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -2105,7 +2105,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-wish",
    "kind": "experiment",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -2135,7 +2135,7 @@
    "id": "pd-neut-tof_lbco-si-mcstas-mcstas",
    "kind": "experiment",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
-   "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
+   "description": "Perovskite with silicon · Two phases in one pattern",
    "formula": "Ba Co La O Si",
    "elements": [
     "Ba",
@@ -2310,7 +2310,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish",
    "kind": "experiment",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -2339,7 +2339,7 @@
    "id": "pd-neut-tof_si-sepd-sepd",
    "kind": "experiment",
    "name": "Silicon [Fd-3m]",
-   "description": "Silicon standard · Neutron time-of-flight data · Peak shape fit",
+   "description": "Silicon standard · Time-of-flight peak shape",
    "formula": "Si",
    "elements": [
     "Si"
@@ -2382,8 +2382,8 @@
     {
      "path": "experiments/pd-neut-tof_si-sepd_ikeda-carpenter-sepd.edi",
      "format": "edi",
-     "sha256": "3eb2e6d877ff7ca7bcd71d4d4d32c9fee5b9da6390e0812064841ffa9b4bbccf",
-     "bytes": 97296
+     "sha256": "9a73a96f7bfbc682ddd7f1cb7699da7202e27969edbba7e32f1a0c150a984b1e",
+     "bytes": 97643
     }
    ]
   },
@@ -2391,7 +2391,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish",
    "kind": "experiment",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -2421,7 +2421,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-d1a",
    "kind": "experiment",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -2449,7 +2449,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-lab",
    "kind": "experiment",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -2550,7 +2550,7 @@
    "id": "pd-xray-cwl_lam7o3-p021-p021",
    "kind": "experiment",
    "name": "La(Ti,Cr,Mn,Fe,Co,Ni,Cu)O₃ [Pnma]",
-   "description": "7 metals share 1 site · Synchrotron X-rays · Fit of atom positions",
+   "description": "High-entropy perovskite · 7 metals share one site",
    "formula": "Co Cr Cu Fe La Mn Ni O Ti",
    "elements": [
     "Co",
@@ -2584,7 +2584,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-bm01",
    "kind": "experiment",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -2684,7 +2684,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_2k5",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2712,7 +2712,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_300k",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2740,7 +2740,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_55k",
    "kind": "experiment",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2768,7 +2768,7 @@
    "id": "sc-neut-cwl_pr2nio4-5c2-llb_5c2",
    "kind": "experiment",
    "name": "Pr₂NiO₄ [Fmmm]",
-   "description": "Layered nickelate crystal · Neutron data · Atom position fit",
+   "description": "Layered nickelate · Extra oxygen between the layers",
    "formula": "Ni O Pr",
    "elements": [
     "Ni",
@@ -2796,7 +2796,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi-heidi",
    "kind": "experiment",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · Neutron data · Atom motion and extinction",
+   "description": "Terbium titanate · Extinction in the crystal",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -2824,7 +2824,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi_simulation-heidi",
    "kind": "experiment",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · No measured data · Simulated reflections",
+   "description": "Terbium titanate · Calculated reflections, no measured data",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -2852,7 +2852,7 @@
    "id": "sc-neut-tof_taurine-senju-senju",
    "kind": "experiment",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -2906,7 +2906,7 @@
    "id": "pd-neut-cwl_cosio-d20-d20-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma]",
-   "description": "Olivine · Neutron powder data · Atom positions and site filling",
+   "description": "Olivine · Two cobalt sites",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2931,7 +2931,7 @@
    "id": "pd-neut-cwl_cosio-d20_2k-d20-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine at 2.3 K · Neutron powder data · Magnetic structure fit",
+   "description": "Olivine at 2.3 K · Magnetic order",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2956,7 +2956,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f-d20-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -2981,7 +2981,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f-scan-files",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -4278,7 +4278,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f-scan",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -4303,7 +4303,7 @@
    "id": "pd-neut-cwl_ho2banio5-d1b-pattern-data",
    "kind": "data",
    "name": "Ho₂BaNiO₅ [P_a2_1/c]",
-   "description": "Neutron powder diffraction · two arms of one propagation-vector star",
+   "description": "Holmium barium nickelate · Two arms of one propagation-vector star",
    "formula": "Ba Ho Ni O",
    "elements": [
     "Ba",
@@ -4329,7 +4329,7 @@
    "id": "pd-neut-cwl_hs-hrpt-hrpt-data",
    "kind": "data",
    "name": "ZnCu₃(OD)₆Cl₂ [R-3m]",
-   "description": "Herbertsmithite · Neutron powder data · Peak asymmetry fit",
+   "description": "Herbertsmithite · Asymmetric peaks at low angles",
    "formula": "Cl Cu O Zn",
    "elements": [
     "Cl",
@@ -4355,7 +4355,7 @@
    "id": "pd-neut-cwl_lamn-3t2-pattern-data",
    "kind": "data",
    "name": "LaMnO₃ [Pbnm]",
-   "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+   "description": "Perovskite manganite · Crystallite size and anisotropic strain",
    "formula": "La Mn O",
    "elements": [
     "La",
@@ -4378,7 +4378,7 @@
    "id": "pd-neut-cwl_lbco-hrpt-hrpt-data",
    "kind": "data",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "La and Ba share 1 site · Neutron powder data · Peak shape fit",
+   "description": "Cobaltite perovskite · La and Ba share one site",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -4430,7 +4430,7 @@
    "id": "pd-neut-cwl_lmo-echidna-echidna-data",
    "kind": "data",
    "name": "LiNiO₂ [R-3m]",
-   "description": "Layered lithium nickel oxide · Neutron data · Li/Ni site mixing fit",
+   "description": "Layered lithium nickel oxide · Li and Ni partly swap sites",
    "formula": "Li Ni O",
    "elements": [
     "Li",
@@ -4455,7 +4455,7 @@
    "id": "pd-neut-cwl_nio-d20_synthetic-d20-data",
    "kind": "data",
    "name": "NiO [C_c2/c]",
-   "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
+   "description": "Nickel oxide · Antiferromagnetic order",
    "formula": "Ni O",
    "elements": [
     "Ni",
@@ -4479,7 +4479,7 @@
    "id": "pd-neut-cwl_y2o3-spodi-spodi-data",
    "kind": "data",
    "name": "Y₂O₃ [Ia-3]",
-   "description": "Yttrium oxide · Neutron powder data · Directional atom motion fit",
+   "description": "Yttrium oxide · Anisotropic atom displacements",
    "formula": "O Y",
    "elements": [
     "O",
@@ -4503,7 +4503,7 @@
    "id": "pd-neut-cwl_yalo3-al2o3-spodi-spodi-data",
    "kind": "data",
    "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
-   "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+   "description": "Two oxides at 3 K · One shared peak shape",
    "formula": "Al O Y",
    "elements": [
     "Al",
@@ -4528,7 +4528,7 @@
    "id": "pd-neut-tof_cecoal-polaris-polaris-data",
    "kind": "data",
    "name": "CeCoAl₃ [Pmma]",
-   "description": "CeCoAl₃ · Neutron time-of-flight data · Structure and background fit",
+   "description": "Cerium intermetallic · Background as a polynomial",
    "formula": "Al Ce Co",
    "elements": [
     "Al",
@@ -4553,7 +4553,7 @@
    "id": "pd-neut-tof_ceo2-pearl-pearl-data",
    "kind": "data",
    "name": "CeO₂ [Fm-3m]",
-   "description": "Ceria standard · Neutron time-of-flight data · Instrument calibration",
+   "description": "Ceria standard · Calibrates the instrument",
    "formula": "Ce O",
    "elements": [
     "Ce",
@@ -4577,7 +4577,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer-expt_n2-data",
    "kind": "data",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -4600,7 +4600,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer-expt_s2-data",
    "kind": "data",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -4623,7 +4623,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-wish_2_9-data",
    "kind": "data",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -4649,7 +4649,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-wish_3_8-data",
    "kind": "data",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -4675,7 +4675,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-wish_4_7-data",
    "kind": "data",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -4701,7 +4701,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish-wish_5_6-data",
    "kind": "data",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -4727,7 +4727,7 @@
    "id": "pd-neut-tof_lbco-si-mcstas-mcstas-data",
    "kind": "data",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
-   "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
+   "description": "Perovskite with silicon · Two phases in one pattern",
    "formula": "Ba Co La O Si",
    "elements": [
     "Ba",
@@ -4909,7 +4909,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish_1_10-data",
    "kind": "data",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -4935,7 +4935,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish_2_9-data",
    "kind": "data",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -4961,7 +4961,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish_3_8-data",
    "kind": "data",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -4987,7 +4987,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish_4_7-data",
    "kind": "data",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -5013,7 +5013,7 @@
    "id": "pd-neut-tof_ncaf-wish-wish_5_6-data",
    "kind": "data",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -5039,7 +5039,7 @@
    "id": "pd-neut-tof_si-sepd-sepd-data",
    "kind": "data",
    "name": "Silicon [Fd-3m]",
-   "description": "Silicon standard · Neutron time-of-flight data · Peak shape fit",
+   "description": "Silicon standard · Time-of-flight peak shape",
    "formula": "Si",
    "elements": [
     "Si"
@@ -5118,7 +5118,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-scan-files",
    "kind": "data",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -5907,7 +5907,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-scan",
    "kind": "data",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -5934,7 +5934,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish_3_8-data",
    "kind": "data",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -5961,7 +5961,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish_4_7-data",
    "kind": "data",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -5988,7 +5988,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p-wish_5_6-data",
    "kind": "data",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -6015,7 +6015,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-d1a-data",
    "kind": "data",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -6038,7 +6038,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab-lab-data",
    "kind": "data",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -6171,7 +6171,7 @@
    "id": "pd-xray-cwl_lam7o3-p021-p021-data",
    "kind": "data",
    "name": "La(Ti,Cr,Mn,Fe,Co,Ni,Cu)O₃ [Pnma]",
-   "description": "7 metals share 1 site · Synchrotron X-rays · Fit of atom positions",
+   "description": "High-entropy perovskite · 7 metals share one site",
    "formula": "Co Cr Cu Fe La Mn Ni O Ti",
    "elements": [
     "Co",
@@ -6202,7 +6202,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-bm01-data",
    "kind": "data",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -6229,7 +6229,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-scan-files",
    "kind": "data",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -6688,7 +6688,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan-scan",
    "kind": "data",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -6774,7 +6774,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_2k5-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -6799,7 +6799,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_300k-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -6824,7 +6824,7 @@
    "id": "sc-neut-cwl_cosio-heidi-heidi_55k-data",
    "kind": "data",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -6849,7 +6849,7 @@
    "id": "sc-neut-cwl_pr2nio4-5c2-llb_5c2-data",
    "kind": "data",
    "name": "Pr₂NiO₄ [Fmmm]",
-   "description": "Layered nickelate crystal · Neutron data · Atom position fit",
+   "description": "Layered nickelate · Extra oxygen between the layers",
    "formula": "Ni O Pr",
    "elements": [
     "Ni",
@@ -6874,7 +6874,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi-heidi-data",
    "kind": "data",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · Neutron data · Atom motion and extinction",
+   "description": "Terbium titanate · Extinction in the crystal",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -6899,7 +6899,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_1-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -6926,7 +6926,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_2-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -6953,7 +6953,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_3-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -6980,7 +6980,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_4-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -7007,7 +7007,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_5-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -7034,7 +7034,7 @@
    "id": "sc-neut-tof_taurine-senju-senju_6-data",
    "kind": "data",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -7213,7 +7213,7 @@
    "id": "pd-neut-cwl_cosio-d20",
    "kind": "project",
    "name": "Co₂SiO₄ [Pnma]",
-   "description": "Olivine · Neutron powder data · Atom positions and site filling",
+   "description": "Olivine · Two cobalt sites",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -7229,8 +7229,8 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20.zip",
      "format": "zip",
-     "sha256": "edb08d443a7ea725e0e8081659f0eda33d6170ddeab567b257459637912c70ef",
-     "bytes": 14176
+     "sha256": "fe1fc73b33e7db5b1d66bf585fc5f4a06c6569e5cf689d153dc107262b7c8d62",
+     "bytes": 14154
     }
    ],
    "case": {
@@ -7338,7 +7338,7 @@
    "id": "pd-neut-cwl_cosio-d20_2k",
    "kind": "project",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine at 2.3 K · Neutron powder data · Magnetic structure fit",
+   "description": "Olivine at 2.3 K · Magnetic order",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -7354,8 +7354,8 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20_2k.zip",
      "format": "zip",
-     "sha256": "bf3bcb8c82268a4b1200ea41e647fccec7345313679b17fc449e37ec113e5bac",
-     "bytes": 16205
+     "sha256": "8312b85476e60d3c573ec05540888f66eeaaebd3e6ef683994d544988a748d3d",
+     "bytes": 16185
     }
    ],
    "case": {
@@ -7470,7 +7470,7 @@
    "id": "pd-neut-cwl_cosio-d20_scan-213f",
    "kind": "project",
    "name": "Co₂SiO₄ [Pnma.1]",
-   "description": "Olivine · 213 cooling patterns · Magnetic fit in sequence",
+   "description": "Olivine on cooling · 213 patterns fitted one after another",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -7486,7 +7486,7 @@
     {
      "path": "projects/pd-neut-cwl_cosio-d20_scan-213f.zip",
      "format": "zip",
-     "sha256": "d828ebeee18ecb8313e96fd0a593fa3e18db82fe7d422dbf8bb275697450d381",
+     "sha256": "413b0577ec9c99a0e3c9da8a8a9b52fdaae4503f5b1567bd6aee4fa0d9843c99",
      "bytes": 3359281
     }
    ],
@@ -7625,7 +7625,7 @@
    "id": "pd-neut-cwl_ho2banio5-d1b",
    "kind": "project",
    "name": "Ho₂BaNiO₅ [P_a2_1/c]",
-   "description": "Neutron powder diffraction · two arms of one propagation-vector star",
+   "description": "Holmium barium nickelate · Two arms of one propagation-vector star",
    "formula": "Ba Ho Ni O",
    "elements": [
     "Ba",
@@ -7642,7 +7642,7 @@
     {
      "path": "projects/pd-neut-cwl_ho2banio5-d1b.zip",
      "format": "zip",
-     "sha256": "abd0d521620b67e40ebf9762e4bb262266a95c842ae0045b5e88d7201889c9b9",
+     "sha256": "237cd2b0f9a4af6132f8411a2a48a81a645a5f32511eb818e13fca4cdcea2a21",
      "bytes": 9569
     }
    ],
@@ -7755,7 +7755,7 @@
    "id": "pd-neut-cwl_hs-hrpt",
    "kind": "project",
    "name": "ZnCu₃(OD)₆Cl₂ [R-3m]",
-   "description": "Herbertsmithite · Neutron powder data · Peak asymmetry fit",
+   "description": "Herbertsmithite · Asymmetric peaks at low angles",
    "formula": "Cl Cu O Zn",
    "elements": [
     "Cl",
@@ -7772,8 +7772,8 @@
     {
      "path": "projects/pd-neut-cwl_hs-hrpt.zip",
      "format": "zip",
-     "sha256": "585a12348ce1b4b0c52d6fcb2694b88237306de78e06f1a168dffc9b69ebdb57",
-     "bytes": 19777
+     "sha256": "3fc8a2e6ab72516d4f87856b7fe748a7bfeaf19a0ec68e5c3f0ddf370cf8f8e0",
+     "bytes": 19769
     }
    ],
    "case": {
@@ -7881,7 +7881,7 @@
    "id": "pd-neut-cwl_lamn-3t2",
    "kind": "project",
    "name": "LaMnO₃ [Pbnm]",
-   "description": "Perovskite manganite · Size and strain · Stephens anisotropic strain",
+   "description": "Perovskite manganite · Crystallite size and anisotropic strain",
    "formula": "La Mn O",
    "elements": [
     "La",
@@ -7895,8 +7895,8 @@
     {
      "path": "projects/pd-neut-cwl_lamn-3t2.zip",
      "format": "zip",
-     "sha256": "f2c3530cc15c6404043ddf2bc3acce4cc3cca6417abaec0da811dbbbe1e7ebfa",
-     "bytes": 69553
+     "sha256": "16fc62af696e45306eb2e39c4175fb0aa58ef5ca5b0a9d0b6d73e43fa3d3e335",
+     "bytes": 69552
     }
    ],
    "case": {
@@ -8004,7 +8004,7 @@
    "id": "pd-neut-cwl_lbco-hrpt",
    "kind": "project",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "La and Ba share 1 site · Neutron powder data · Peak shape fit",
+   "description": "Cobaltite perovskite · La and Ba share one site",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -8021,8 +8021,8 @@
     {
      "path": "projects/pd-neut-cwl_lbco-hrpt.zip",
      "format": "zip",
-     "sha256": "07f07a4861470cb470703affef24fabd193e5a0da459ef1ec7702384f964a81b",
-     "bytes": 15862
+     "sha256": "b4eee6c7429ed597e630324df1967bc7d970d784bd6a858bb0e62d4cb8c5e405",
+     "bytes": 15855
     }
    ],
    "case": {
@@ -8156,7 +8156,7 @@
    "id": "pd-neut-cwl_lbco_simulation",
    "kind": "project",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m]",
-   "description": "Cubic perovskite · No measured data · Simulated neutron pattern",
+   "description": "Cubic perovskite · Calculated pattern, no measured data",
    "formula": "Ba Co La O",
    "elements": [
     "Ba",
@@ -8173,8 +8173,8 @@
     {
      "path": "projects/pd-neut-cwl_lbco_simulation.zip",
      "format": "zip",
-     "sha256": "9f54c398005120e4f170ab125bd2a3bf564634b126cdc205df58100c61469f10",
-     "bytes": 1568
+     "sha256": "862459d9eb4c88083dfaa2987d0d5998bbf9ba5d685cd0921a30a562eb8dcc95",
+     "bytes": 1565
     }
    ],
    "case": {
@@ -8280,7 +8280,7 @@
    "id": "pd-neut-cwl_lmo-echidna",
    "kind": "project",
    "name": "LiNiO₂ [R-3m]",
-   "description": "Layered lithium nickel oxide · Neutron data · Li/Ni site mixing fit",
+   "description": "Layered lithium nickel oxide · Li and Ni partly swap sites",
    "formula": "Li Ni O",
    "elements": [
     "Li",
@@ -8296,8 +8296,8 @@
     {
      "path": "projects/pd-neut-cwl_lmo-echidna.zip",
      "format": "zip",
-     "sha256": "20d1e85cdc4200af444414e598c472a98665d8b10bc786ebd9435ba170af302f",
-     "bytes": 38814
+     "sha256": "8e770e73ace132f8680b0349fac7ecf51e772eaead56780950d55e3000106465",
+     "bytes": 38805
     }
    ],
    "case": {
@@ -8405,7 +8405,7 @@
    "id": "pd-neut-cwl_nio-d20_synthetic",
    "kind": "project",
    "name": "NiO [C_c2/c]",
-   "description": "Magnetic nickel oxide · Simulated neutron data · Magnetic moment fit",
+   "description": "Nickel oxide · Antiferromagnetic order",
    "formula": "Ni O",
    "elements": [
     "Ni",
@@ -8420,8 +8420,8 @@
     {
      "path": "projects/pd-neut-cwl_nio-d20_synthetic.zip",
      "format": "zip",
-     "sha256": "0d6cab5433271e1acede33d1746644e3ac218567a3f1685669f65d1436133c92",
-     "bytes": 8829
+     "sha256": "3cf2b05722f0e34ec276d5029a26e56040b695a4ab0c3a301a2eca004a178810",
+     "bytes": 8804
     }
    ],
    "case": {
@@ -8429,7 +8429,7 @@
     "id": "pd-neut-cwl_nio-d20_synthetic",
     "order": 7,
     "provenance": "# pd-neut-cwl_nio-d20_synthetic: provenance\n\nThis case holds a **simulated** pattern, not a measurement. edi calculated it from the model below and counting noise\nwas added, so the fit can be checked against the values the pattern came from.\n\n## Sources\n\n- **Data:** simulated, in the `_data` loop of `project/experiments/d20.edi` (1401 points, sha256 of the file as\n  written `3af147f8abc444a3ba6cd79b6c86553adb48c7df784dd3bddd1c27b2712f23b2`), licence BSD-3-Clause as the rest of\n  edi. `tools/cli_projects/build_nio_d20_synthetic.py` writes the whole project: it calculates the generating model\n  below with `python -m edi calc` (crysta `98b5fbb0`), draws Poisson counts from the calculated intensity with\n  NumPy's `default_rng(20261201)`, and gives each point the square root of its counts as its uncertainty. Running it\n  again writes the same file.\n- **Model:** the magnetic structure of NiO as MAGNDATA entry 1.6 describes it (Bilbao Crystallographic Server,\n  https://www.cryst.ehu.eus/magndata/, cited as S. V. Gallego et al., J. Appl. Cryst. 49 (2016) 1750–1776,\n  doi:10.1107/S1600576716012863), from E. Ressouche, N. Kernavanois, L.-P. Regnault and J.-Y. Henry, Physica B\n  385–386 (2006) 394, doi:10.1016/j.physb.2006.05.082. The structure file is written for edi from those published\n  values; the MAGNDATA file itself is not copied. The parent group is Fm-3m (225) with a = 4.175 Å; the magnetic cell\n  is 2a × 2b × 2c (a = 8.35 Å) with k = (½, ½, ½), and the magnetic space group is C_c2/c (BNS 15.90), a Type IV\n  group: 16 of its 32 centring translations reverse time. Ni sits at (0, 0, 0) and O at (¾, ½, 0). The moment follows\n  the published direction (1, 1, −2), on the symmetry form (My, My, Mz). MAGNDATA gives the direction with an\n  arbitrary length; the length used here, 1.91 μB, is chosen for the simulation, close to the values reported for\n  NiO.\n- **Form factor:** Ni²⁺ in the dipole approximation with the ⟨j2⟩ term at 0, so ⟨j0⟩ alone.\n\n## Generating values\n\n| quantity | value |\n| --- | --- |\n| instrument | D20 (ILL) as a constant-wavelength neutron powder diffractometer, wavelength 1.87 Å, 2θ zero 0 |\n| 2θ range | 10° to 150° in steps of 0.1° |\n| profile | Thompson-Cox-Hastings pseudo-Voigt: U 0.27, V −0.59, W 0.41, X 0, Y 0.02, cut-off 8 FWHM |\n| background | flat, 300 counts (two line-segment points at 10° and 150°) |\n| scale | 0.1 |\n| cell | a = b = c = 8.35 Å |\n| displacements | Biso Ni 0.3 Å², O 0.4 Å² |\n| Ni moment | (0.78, 0.78, −1.56) μB, size 1.911 μB |\n\n## The start\n\nThe project starts with three groups of values moved away from the generating ones, and only those are free: the\nscale at 0.07, the Ni moment at (0.5, 0.5, −1.0) μB (the same direction, 1.225 μB), and the Gaussian width W at 0.6.\nW cannot start lower than about 0.33, because with U 0.27 and V −0.59 the Gaussian variance would turn negative near\n2θ = 95°. The constraint `moment_z = -2 * moment_y` holds the direction of the moment. Everything else is fixed at its generating\nvalue.\n\n## Expected values\n\n`python -m edi fit --report machine` on a copy of the project (edi `f3322f55` with this case, crysta `98b5fbb0`)\nended `done` after 4 iterations with reduced χ² 1.0494, with both moment components free. Since 25 December 2026 a\nconstraint holds the direction of the moment: the powder pattern hardly tells it, the uncertainties of the two\ncomponents ran to 28 μB, and a saved project opened with reduced χ² 2.69. The fit now ends after 5 iterations with\nreduced χ² 1.0482 and Rwp 5.04 %, and a saved project opens with 1.0482:\n\n| parameter | generating | start | fitted |\n| --- | --- | --- | --- |\n| scale | 0.1 | 0.07 | 0.09983(28) |\n| W | 0.41 | 0.6 | 0.4093(7) |\n| Ni My (= Mx), μB | 0.78 | 0.5 | 0.7770(56) |\n| Ni Mz (= −2 My), μB | −1.56 | −1.0 | −1.554(12) |\n| Ni moment size, μB | 1.911 | 1.225 | 1.903(14) |\n\n`expected.json` uses the generating values as the references, each within two of edi's standard uncertainties, with\nthe three free parameters. The iterations and reduced χ² are regression pins of edi's own fit.\n",
-    "title": "NiO on D20, simulated pattern",
+    "title": "NiO, simulated pattern",
     "nav_title": "NiO pd-neut-cwl",
     "diffraction_lib": {
      "tutorial": "refine-cosio-d20",
@@ -8533,7 +8533,7 @@
    "id": "pd-neut-cwl_y2o3-spodi",
    "kind": "project",
    "name": "Y₂O₃ [Ia-3]",
-   "description": "Yttrium oxide · Neutron powder data · Directional atom motion fit",
+   "description": "Yttrium oxide · Anisotropic atom displacements",
    "formula": "O Y",
    "elements": [
     "O",
@@ -8548,8 +8548,8 @@
     {
      "path": "projects/pd-neut-cwl_y2o3-spodi.zip",
      "format": "zip",
-     "sha256": "85021155b92407f7a9b3729e0c5c8cb416dd898744aadc609ca69ac3ef41ac7b",
-     "bytes": 17678
+     "sha256": "96eab9ae9fa554b8001a0dee1e3be0de053f708dcafbd9d46f16e69eb6ae4e35",
+     "bytes": 17666
     }
    ],
    "case": {
@@ -8657,7 +8657,7 @@
    "id": "pd-neut-cwl_yalo3-al2o3-spodi",
    "kind": "project",
    "name": "YAlO₃ [Pbnm] / Al₂O₃ [R-3c]",
-   "description": "2 phases at 3 K · Neutron powder data · Shared peak shape fit",
+   "description": "Two oxides at 3 K · One shared peak shape",
    "formula": "Al O Y",
    "elements": [
     "Al",
@@ -8673,8 +8673,8 @@
     {
      "path": "projects/pd-neut-cwl_yalo3-al2o3-spodi.zip",
      "format": "zip",
-     "sha256": "716f4be31c57ec46567d5d80f537b389924d7e5b5fd99da1b288776a8052694d",
-     "bytes": 18959
+     "sha256": "a50a2d8c624ea8fdee105e385e554bede66a0804ee2406503e3d45d9ff8f6354",
+     "bytes": 18945
     }
    ],
    "case": {
@@ -8783,7 +8783,7 @@
    "id": "pd-neut-tof_cecoal-polaris",
    "kind": "project",
    "name": "CeCoAl₃ [Pmma]",
-   "description": "CeCoAl₃ · Neutron time-of-flight data · Structure and background fit",
+   "description": "Cerium intermetallic · Background as a polynomial",
    "formula": "Al Ce Co",
    "elements": [
     "Al",
@@ -8799,8 +8799,8 @@
     {
      "path": "projects/pd-neut-tof_cecoal-polaris.zip",
      "format": "zip",
-     "sha256": "d85cea4a8e09b7c4f9443737f1f97bf75a731c4d41314109d7e6acc3f9d8d09f",
-     "bytes": 36735
+     "sha256": "2ebc23ae9d26614d04fa0a4ed7efecae602fca2743d326c78e5bb61f56931c4e",
+     "bytes": 36723
     }
    ],
    "case": {
@@ -8908,7 +8908,7 @@
    "id": "pd-neut-tof_ceo2-pearl",
    "kind": "project",
    "name": "CeO₂ [Fm-3m]",
-   "description": "Ceria standard · Neutron time-of-flight data · Instrument calibration",
+   "description": "Ceria standard · Calibrates the instrument",
    "formula": "Ce O",
    "elements": [
     "Ce",
@@ -8923,8 +8923,8 @@
     {
      "path": "projects/pd-neut-tof_ceo2-pearl.zip",
      "format": "zip",
-     "sha256": "4690334ad82a0c511cacbf147e09aadc5b6d7fdb0e71a6582fb7721ffd62c2b2",
-     "bytes": 32989
+     "sha256": "de4a9f043fd30c186d2112b7e9283b5e9a10ae10a83e1f3c2b03993e1c6241be",
+     "bytes": 32973
     }
    ],
    "case": {
@@ -9032,7 +9032,7 @@
    "id": "pd-neut-tof_ferrite-austenite-beer",
    "kind": "project",
    "name": "Ferrite [Im-3m] / Austenite [Fm-3m]",
-   "description": "Duplex steel · 2 simulated neutron banks · Joint calibration",
+   "description": "Duplex steel · 2 banks fitted together",
    "formula": "Fe",
    "elements": [
     "Fe"
@@ -9046,8 +9046,8 @@
     {
      "path": "projects/pd-neut-tof_ferrite-austenite-beer.zip",
      "format": "zip",
-     "sha256": "dcbe6f657ed6b87e2cc097d342eaa8178a16427fa3e7f1c0f284aa5eb0560e85",
-     "bytes": 172742
+     "sha256": "06a5186decb2c6cf19c01164e9379373aba92f437c874d915decb4f97f563b91",
+     "bytes": 172729
     }
    ],
    "case": {
@@ -9157,7 +9157,7 @@
    "id": "pd-neut-tof_ho2bacuo5-wish",
    "kind": "project",
    "name": "Ho₂BaCuO₅ [P2₁'/c] / Ho₂O₃ [Ia-3]",
-   "description": "2 oxides · 4 neutron bank pairs · Joint fit of moments and shifts",
+   "description": "Two oxides · Magnetic order, 4 bank pairs fitted together",
    "formula": "Ba Cu Ho O",
    "elements": [
     "Ba",
@@ -9174,8 +9174,8 @@
     {
      "path": "projects/pd-neut-tof_ho2bacuo5-wish.zip",
      "format": "zip",
-     "sha256": "6d50e363c2e990dd94eed4c741554c37990dd5a77c406155bec74b1ecaa1db9a",
-     "bytes": 438276
+     "sha256": "ad56ed0d0ae2aea8c58fe50a4d6acec7e8e1316059eaa922e1d3282601e07571",
+     "bytes": 438116
     }
    ],
    "case": {
@@ -9291,7 +9291,7 @@
    "id": "pd-neut-tof_lbco-si-mcstas",
    "kind": "project",
    "name": "La₀.₅Ba₀.₅CoO₃ [Pm-3m] / Silicon [Fd-3m]",
-   "description": "Perovskite and silicon · Simulated time-of-flight data · 2-phase fit",
+   "description": "Perovskite with silicon · Two phases in one pattern",
    "formula": "Ba Co La O Si",
    "elements": [
     "Ba",
@@ -9308,8 +9308,8 @@
     {
      "path": "projects/pd-neut-tof_lbco-si-mcstas.zip",
      "format": "zip",
-     "sha256": "c9ed6e07eed54212646e8b870bd0cd611896427cbdc54436761dd54332426d37",
-     "bytes": 35279
+     "sha256": "086cae244c01f27cf73f25bcad4dcc808799d5d86fc55b5b938312621d551de5",
+     "bytes": 35272
     }
    ],
    "case": {
@@ -9444,7 +9444,7 @@
    "id": "pd-neut-tof_ncaf-wish",
    "kind": "project",
    "name": "Na₂Ca₃Al₂F₁₄ [I2₁3]",
-   "description": "Fluoride powder · 5 neutron bank pairs · Joint instrument calibration",
+   "description": "Fluoride · 5 bank pairs fitted together",
    "formula": "Al Ca F Na",
    "elements": [
     "Al",
@@ -9461,8 +9461,8 @@
     {
      "path": "projects/pd-neut-tof_ncaf-wish.zip",
      "format": "zip",
-     "sha256": "9c17c2692e3c824bd23603fddadf35d506ced4cf9d3ec1a8dd1ed819d92b7d05",
-     "bytes": 271016
+     "sha256": "c4b21f0957b60d1f2c830044245e5706f2d9423cfd9f98f4d0abc6c1483f08d6",
+     "bytes": 270998
     }
    ],
    "case": {
@@ -9574,7 +9574,7 @@
    "id": "pd-neut-tof_si-sepd",
    "kind": "project",
    "name": "Silicon [Fd-3m]",
-   "description": "Silicon standard · Neutron time-of-flight data · Peak shape fit",
+   "description": "Silicon standard · Time-of-flight peak shape",
    "formula": "Si",
    "elements": [
     "Si"
@@ -9588,8 +9588,8 @@
     {
      "path": "projects/pd-neut-tof_si-sepd.zip",
      "format": "zip",
-     "sha256": "6c0d8643dbef8ccd826d94b10e10d31c5a2307ae544e9d4a0ed3b448e6e36abb",
-     "bytes": 33274
+     "sha256": "ab9c70f4d5b68d2e13155a018879c422d015a67973a88657c3ffc96a70303d4d",
+     "bytes": 33262
     }
    ],
    "case": {
@@ -9712,8 +9712,8 @@
     {
      "path": "projects/pd-neut-tof_si-sepd_ikeda-carpenter.zip",
      "format": "zip",
-     "sha256": "80db68fa992a09bb0b96f024c483c5d7ef5f7983dc9e57cf6358bf25e636d876",
-     "bytes": 33367
+     "sha256": "c4c8b5ec30cd6dfffe6ec88c51945bad5c91139e7952180108f8643a40b61452",
+     "bytes": 33443
     }
    ]
   },
@@ -9721,7 +9721,7 @@
    "id": "pd-neut-tof_y2cugamn4o12-wish_scan-32p",
    "kind": "project",
    "name": "Y₂CuGaMn₄O₁₂ [P4₂/nm′c′]",
-   "description": "Magnetic oxide · 32 temperatures × 4 banks · Joint fits",
+   "description": "Magnetic oxide · 32 temperatures, 4 banks each",
    "formula": "Cu Ga Mn O Y",
    "elements": [
     "Cu",
@@ -9739,8 +9739,8 @@
     {
      "path": "projects/pd-neut-tof_y2cugamn4o12-wish_scan-32p.zip",
      "format": "zip",
-     "sha256": "bb448164ff760a02e58a20e7e9d0b07391ca2fad19cc40c1870347766d2c1903",
-     "bytes": 275001
+     "sha256": "53cefc3b38547939e273251c68b9ae6ee9459fa56e35f197f340c61737fef62b",
+     "bytes": 274993
     }
    ]
   },
@@ -9748,7 +9748,7 @@
    "id": "pd-neut-xray-cwl_pbso4-d1a-lab",
    "kind": "project",
    "name": "PbSO₄ [Pnma]",
-   "description": "Lead sulfate · Neutron and X-ray data · Joint structure fit",
+   "description": "Lead sulfate · Neutrons and X-rays fitted together",
    "formula": "O Pb S",
    "elements": [
     "O",
@@ -9762,15 +9762,15 @@
     {
      "path": "projects/pd-neut-xray-cwl_pbso4-d1a-lab.zip",
      "format": "zip",
-     "sha256": "925607e98f437a669e94af4711561ece9b9cea70fabfa0b4dac6709ee818caa6",
-     "bytes": 57339
+     "sha256": "835f079421f64c7c64d82f7942d9ef5c0bfd5b5cd6c161e6671338bc71adb746",
+     "bytes": 57336
     }
    ],
    "case": {
     "schema": "edi-case/1",
     "id": "pd-neut-xray-cwl_pbso4-d1a-lab",
     "order": 23,
-    "provenance": "# pd-neut-xray-cwl_pbso4-d1a-lab — provenance\n\nPbSO4 from the Rietveld round robin (R. J. Hill, J. Appl. Cryst. 25, 589, 1992), fitted against two patterns at once:\nthe D1A (ILL) constant-wavelength neutron pattern and the laboratory Cu Kα X-ray pattern. One structure is linked to\nboth experiments, so the X-ray pattern fixes the cell. The neutron wavelength stays at D1A's 1.91 Å, as in FullProf's\nreference fit.\n\n## Sources\n\n| file | origin |\n| --- | --- |\n| `data/pbso4-d1a.xys` | diffraction-lib's dataset `meas-pbso4-d1a` (`measured/pbso4-d1a.xys`) |\n| `data/pbso4-xray.xys` | diffraction-lib's dataset `meas-pbso4-xray` (`measured/pbso4-xray.xys`) |\n| `project/` | built by `tools/cli_projects/build_catalogue_projects.py` from the two files above |\n\nBoth files come from the data repository `easyscience/diffraction` at commit\n`3ec801667904578ea39f1a4f4aa941866543a669`, licensed BSD-3-Clause, and match the sha256 its `index.json` records:\n\n| file | sha256 |\n| --- | --- |\n| `pbso4-d1a.xys` | `0ebfd3ed320a908a6c9418cac927d2e2ef47e168ad1d9b84bfe67d191826fdf8` |\n| `pbso4-xray.xys` | `1d4508a6296bc00f1858d1833502cb524394c80900f986f2771df1d6ad797855` |\n\nThey hold the same points as the D1A and X-ray patterns of `pd-neut-cwl_pbso4_beba-asymmetry` and\n`pd-xray-cwl_pbso4-lab_round-robin`. The model follows diffraction-lib's tutorial `refine-pbso4-joint` (develop\n`cb2cda7b`): space group, cell start, wavelengths, background positions, excluded X-ray regions and the joint fit.\n\n## The start\n\nThe project starts the way a user's own measurement would: zero shift 0 on both patterns, the peak profile only roughly\nright (U, V, W to one significant figure, mixing 0.5, asymmetry 0), Biso 0.5 on every site, the coordinates of the\nround-robin structure rounded to two decimals, and a flat background at the level read off each pattern (the tenth\npercentile of the fitted intensities: 200 counts for D1A, 140 for the X-ray pattern). The free set is what a user fits\nhere: the cell, every free coordinate and Biso, both scales and zero shifts, both profiles with their asymmetry, the\neight D1A background points and the six Chebyshev terms of the X-ray background (51 parameters). The neutron wavelength\nis fixed, as FullProf's reference fit keeps it, so the two programs fit the same model.\n\n## Differences from the tutorial\n\n- The tutorial fixes the profile and background at a converged fit and frees only the cell, Biso, scales, zero shifts\n  and neutron wavelength; here they start rough and are free, and the wavelength is fixed.\n- diffraction-lib's Bérar-Baldinozzi profile has the Thompson-Cox-Hastings Lorentzian terms; edi's has a pseudo-Voigt\n  mixing parameter (`mixing_eta_0`) in their place.\n- The X-ray polarization (coefficient 0.5, monochromator 2θ 26.565°) and the Bérar-Baldinozzi limits (180° neutron,\n  160° X-ray) and profile cutoffs are those of edi's two single-pattern PbSO4 projects, which were checked against\n  FullProf; the tutorial gives 0.58 and 28°.\n- The tutorial's minimizer tolerance setting is left out; edi fits with its own minimizer.\n\n## The check against FullProf\n\nFullProf and edi write the Bérar-Baldinozzi asymmetry in different forms, and no mapping of the four\ncoefficients makes them agree; crysta tracks this difference in the asymmetry convention as a known issue.\nSo `expected.json` compares the full model with FullProf's on R<sub>wp</sub>, within 5 %, and on the number\nof free parameters only. Every other fitted value is compared on a second fit of both programs with the four\ncoefficients fixed at 0: the record's `asymmetry-off` variant against FullProf's fit in\n`knowledge/fitting/fullprof/pd-neut-xray-cwl_pbso4-d1a-lab/asymmetry-off/`.\n\n**Re-pinned 2026-11-11.** The default stop rules are now the χ² change and Shift/s.u. together (Shift/s.u. counting only\nafter two consecutive iterations), and the project no longer declares the Shift/s.u. rule alone; the default descent now\nruns fast descent and the ladder for three iterations each from the start and continues with the one at the lower χ².\nMeasured with `python -m edi fit --report machine --verbosity full` linked against crysta `edab5435`,\n`OMP_NUM_THREADS=4`: iterations 12 → 9; asymmetry-off iterations 18 → 15. No `reference` value moved.\n",
+    "provenance": "# pd-neut-xray-cwl_pbso4-d1a-lab — provenance\n\nPbSO4 from the Rietveld round robin (R. J. Hill, J. Appl. Cryst. 25, 589, 1992), fitted against two patterns at once:\nthe D1A (ILL) constant-wavelength neutron pattern and the laboratory Cu Kα X-ray pattern. One structure is linked to\nboth experiments, so the X-ray pattern fixes the cell and the neutron wavelength is fitted from its start at D1A's 1.91 Å.\n\n## Sources\n\n| file | origin |\n| --- | --- |\n| `data/pbso4-d1a.xys` | diffraction-lib's dataset `meas-pbso4-d1a` (`measured/pbso4-d1a.xys`) |\n| `data/pbso4-xray.xys` | diffraction-lib's dataset `meas-pbso4-xray` (`measured/pbso4-xray.xys`) |\n| `project/` | built by `tools/cli_projects/build_catalogue_projects.py` from the two files above |\n\nBoth files come from the data repository `easyscience/diffraction` at commit\n`3ec801667904578ea39f1a4f4aa941866543a669`, licensed BSD-3-Clause, and match the sha256 its `index.json` records:\n\n| file | sha256 |\n| --- | --- |\n| `pbso4-d1a.xys` | `0ebfd3ed320a908a6c9418cac927d2e2ef47e168ad1d9b84bfe67d191826fdf8` |\n| `pbso4-xray.xys` | `1d4508a6296bc00f1858d1833502cb524394c80900f986f2771df1d6ad797855` |\n\nThey hold the same points as the D1A and X-ray patterns of `pd-neut-cwl_pbso4_beba-asymmetry` and\n`pd-xray-cwl_pbso4-lab_round-robin`. The model follows diffraction-lib's tutorial `refine-pbso4-joint` (develop\n`cb2cda7b`): space group, cell start, wavelengths, background positions, excluded X-ray regions and the joint fit.\n\n## The start\n\nThe project starts the way a user's own measurement would: zero shift 0 on both patterns, the peak profile only roughly\nright (U, V, W to one significant figure, mixing 0.5, asymmetry 0), Biso 0.5 on every site, the coordinates of the\nround-robin structure rounded to two decimals, and a flat background at the level read off each pattern (the tenth\npercentile of the fitted intensities: 200 counts for D1A, 140 for the X-ray pattern). The free set is what a user fits\nhere: the cell, every free coordinate and Biso, both scales and zero shifts, both profiles with their asymmetry, the\neight D1A background points, the six Chebyshev terms of the X-ray background and the neutron wavelength (52 parameters).\nThe X-ray wavelengths are fixed: they set the scale of the cell. With the neutron wavelength held at 1.91 Å the cells of\nthe two patterns differ by about 0.11 % in a, b and c alike, and reduced χ² is 3.92 instead of 3.18.\n\n## Differences from the tutorial\n\n- The tutorial fixes the profile and background at a converged fit and frees only the cell, Biso, scales, zero shifts\n  and neutron wavelength; here they start rough and are free as well.\n- diffraction-lib's Bérar-Baldinozzi profile has the Thompson-Cox-Hastings Lorentzian terms; edi's has a pseudo-Voigt\n  mixing parameter (`mixing_eta_0`) in their place.\n- The X-ray polarization (coefficient 0.5, monochromator 2θ 26.565°) and the Bérar-Baldinozzi limits (180° neutron,\n  160° X-ray) and profile cutoffs are those of edi's two single-pattern PbSO4 projects, which were checked against\n  FullProf; the tutorial gives 0.58 and 28°.\n- The tutorial's minimizer tolerance setting is left out; edi fits with its own minimizer.\n\n## The check against FullProf\n\nFullProf and edi write the Bérar-Baldinozzi asymmetry in different forms, and no mapping of the four\ncoefficients makes them agree; crysta tracks this difference in the asymmetry convention as a known issue.\nFullProf's fits also hold the neutron wavelength at 1.91 Å. So `expected.json` compares two further fits of edi with them,\nboth with that wavelength held. The `wavelength-held` variant is the full model, compared on R<sub>wp</sub>, within 5 %,\nand on the number of free parameters. The `asymmetry-off` variant also fixes the four coefficients at 0 in both\nprograms and is compared on every other fitted value, against FullProf's fit in\n`knowledge/fitting/fullprof/pd-neut-xray-cwl_pbso4-d1a-lab/asymmetry-off/`. The fit of the project itself, with the\nwavelength free, keeps edi's own result.\n\n**Re-pinned 2026-11-11.** The default stop rules are now the χ² change and Shift/s.u. together (Shift/s.u. counting only\nafter two consecutive iterations), and the project no longer declares the Shift/s.u. rule alone; the default descent now\nruns fast descent and the ladder for three iterations each from the start and continues with the one at the lower χ².\nMeasured with `python -m edi fit --report machine --verbosity full` linked against crysta `edab5435`,\n`OMP_NUM_THREADS=4`: iterations 12 → 9; asymmetry-off iterations 18 → 15. No `reference` value moved.\n",
     "title": "PbSO₄ on D1A and a laboratory diffractometer",
     "nav_title": "PbSO₄ pd-neut-xray-cwl",
     "diffraction_lib": {
@@ -9857,8 +9857,10 @@
      "kind": "committed-document",
      "record_sha256": "42f721c268a8e493f006edf4fd983b052562f8c079f4b559e43d0aeae3bf0211",
      "values": {
-      "iterations": 11.0,
-      "reduced_chi_square": 3.915337712
+      "n_free": 52.0,
+      "rwp": 0.05229778162,
+      "iterations": 13.0,
+      "reduced_chi_square": 3.18238724
      }
     },
     "interfaces": [
@@ -9891,7 +9893,7 @@
     {
      "path": "projects/pd-xray-cwl_ceo2-round-robin.zip",
      "format": "zip",
-     "sha256": "4d030138da076940bc80bd10b53db04cc2d897ec278afb544ee9b8052614809b",
+     "sha256": "a279e04c70145dc609eeb4814ddfbee91648994ad7be53cd695e398d9660d3b4",
      "bytes": 238862
     }
    ],
@@ -10035,7 +10037,7 @@
    "id": "pd-xray-cwl_lam7o3-p021",
    "kind": "project",
    "name": "La(Ti,Cr,Mn,Fe,Co,Ni,Cu)O₃ [Pnma]",
-   "description": "7 metals share 1 site · Synchrotron X-rays · Fit of atom positions",
+   "description": "High-entropy perovskite · 7 metals share one site",
    "formula": "Co Cr Cu Fe La Mn Ni O Ti",
    "elements": [
     "Co",
@@ -10057,8 +10059,8 @@
     {
      "path": "projects/pd-xray-cwl_lam7o3-p021.zip",
      "format": "zip",
-     "sha256": "a87949670b6312b27aa43f56a4f4e6500d5b7edc75fe3ad899ce47c150133594",
-     "bytes": 22242
+     "sha256": "ca54a3c24539852139233f0d738c238100ecb33c3eae8793c1f3fa4ef007cece",
+     "bytes": 22229
     }
    ],
    "case": {
@@ -10161,7 +10163,7 @@
    "id": "pd-xray-cwl_latp-bm01_scan",
    "kind": "project",
    "name": "LATP [R-3c] / AlPO₄ [C222₁] / AlPO₄ [P6₃mc]",
-   "description": "3 phosphate phases · 73 X-ray patterns · Linked atom motion fit",
+   "description": "Three phosphates · 73 patterns",
    "formula": "Al Li O P Ti",
    "elements": [
     "Al",
@@ -10179,8 +10181,8 @@
     {
      "path": "projects/pd-xray-cwl_latp-bm01_scan.zip",
      "format": "zip",
-     "sha256": "c6120bc16f32a918f1c278129588b6bee42e6cbdad64317cb96c544de7aa466d",
-     "bytes": 3738
+     "sha256": "6d97289fb4985b49eca8b0fd8d7b1d07e5d3bd459b938c68fb502e6e65b896de",
+     "bytes": 3717
     }
    ],
    "case": {
@@ -10344,7 +10346,7 @@
    "id": "sc-neut-cwl_cosio-heidi",
    "kind": "project",
    "name": "Co₂SiO₄ [Pnma] at 300 K, 55 K and 2.5 K",
-   "description": "Olivine crystal · Neutron data at 3 temperatures · Separate fits",
+   "description": "Olivine · 3 temperatures side by side",
    "formula": "Co O Si",
    "elements": [
     "Co",
@@ -10360,8 +10362,8 @@
     {
      "path": "projects/sc-neut-cwl_cosio-heidi.zip",
      "format": "zip",
-     "sha256": "1d8927e436254d93c1294397b309f166a91cc086b4a31e83065aa6a8bda51586",
-     "bytes": 52352
+     "sha256": "001763b9423ff8dcaab31a88116ac6f1c740544ee14cbd807761b7c9882c9fd7",
+     "bytes": 52370
     }
    ],
    "case": {
@@ -10482,7 +10484,7 @@
    "id": "sc-neut-cwl_pr2nio4-5c2",
    "kind": "project",
    "name": "Pr₂NiO₄ [Fmmm]",
-   "description": "Layered nickelate crystal · Neutron data · Atom position fit",
+   "description": "Layered nickelate · Extra oxygen between the layers",
    "formula": "Ni O Pr",
    "elements": [
     "Ni",
@@ -10498,8 +10500,8 @@
     {
      "path": "projects/sc-neut-cwl_pr2nio4-5c2.zip",
      "format": "zip",
-     "sha256": "6837c781bab4f6e263ea7562a6fb4e324deda0c57f0b53501383ecb8ed32a54e",
-     "bytes": 3997
+     "sha256": "2293dcf78dbead7f6119caf91c209ae238a750b9cd7ce4d83c619e1a46177188",
+     "bytes": 3993
     }
    ],
    "case": {
@@ -10607,7 +10609,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi",
    "kind": "project",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · Neutron data · Atom motion and extinction",
+   "description": "Terbium titanate · Extinction in the crystal",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -10623,8 +10625,8 @@
     {
      "path": "projects/sc-neut-cwl_tb2ti2o7-heidi.zip",
      "format": "zip",
-     "sha256": "53162eeafdaa94b02b04a20fa803de551b451e9d7b019a74e122acf012351733",
-     "bytes": 4593
+     "sha256": "eae76aa51b2d3f697f0333da435ce4aad5564375d2bda015c5cdaa962225cb98",
+     "bytes": 4581
     }
    ],
    "case": {
@@ -10734,7 +10736,7 @@
    "id": "sc-neut-cwl_tb2ti2o7-heidi_simulation",
    "kind": "project",
    "name": "Tb₂Ti₂O₇ [Fd-3m]",
-   "description": "Terbium titanate crystal · No measured data · Simulated reflections",
+   "description": "Terbium titanate · Calculated reflections, no measured data",
    "formula": "O Tb Ti",
    "elements": [
     "O",
@@ -10750,8 +10752,8 @@
     {
      "path": "projects/sc-neut-cwl_tb2ti2o7-heidi_simulation.zip",
      "format": "zip",
-     "sha256": "b9b3295d7a77731302fd01257c3d744187b80bc264d3b6fe4a1e624635ed763f",
-     "bytes": 1717
+     "sha256": "a44bfd8f7d8480568f84309929565fafe60cf7ae09faab174c4549166d4c5799",
+     "bytes": 1711
     }
    ],
    "case": {
@@ -10857,7 +10859,7 @@
    "id": "sc-neut-tof_taurine-senju",
    "kind": "project",
    "name": "Taurine [P2₁/c]",
-   "description": "Taurine crystal · 6 time-of-flight sets · Joint atom motion fit",
+   "description": "Organic crystal · 6 data sets fitted together, extinction",
    "formula": "C H N O S",
    "elements": [
     "C",
@@ -10875,7 +10877,7 @@
     {
      "path": "projects/sc-neut-tof_taurine-senju.zip",
      "format": "zip",
-     "sha256": "e27957e8360e2090fcd561e2bfedbd71117e0444f2d994b751bb1d0f82f6d870",
+     "sha256": "ec3632c27c1af700ae169b49ccb82fb4b186e03688f89313ed357b57ec42aa64",
      "bytes": 19838
     }
    ],
